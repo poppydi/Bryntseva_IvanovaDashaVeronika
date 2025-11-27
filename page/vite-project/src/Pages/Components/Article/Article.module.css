@@ -1,0 +1,8 @@
+.article {
+    background-color: #ddd;
+    padding: 15px;
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }

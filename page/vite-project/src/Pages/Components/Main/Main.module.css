@@ -1,0 +1,8 @@
+.main {
+    background-color: #ff9988;
+    padding: 20px;
+    border: 2px solid red;
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+  }

@@ -1,0 +1,12 @@
+.footer {
+    background-color: #ff9988;
+    padding: 20px;
+    border: 2px solid red;
+    margin-top: 20px;
+  }
+  
+  .nav {
+    background-color: #ccff99;
+    padding: 50px;
+    margin-top: 10px;
+  }

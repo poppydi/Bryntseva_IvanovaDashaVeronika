@@ -1,0 +1,6 @@
+.aside {
+  background-color: #ddd;
+  height: 550px;
+  padding: 5px;
+  flex: 1;
+}
